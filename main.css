@@ -1,0 +1,13 @@
+body{
+            
+            max-width: auto;
+            margin: auto;
+}
+table, tr, td, th, thead,tbody, caption{
+    border: 1px solid black;
+    font-family: 'Courier New', Courier, monospace;
+    border-collapse: collapse;
+    padding: 0.5em;
+    
+    
+}
